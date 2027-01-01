@@ -1,0 +1,1 @@
+{"builds":[{"chipFamily":"ESP32","parts":[{"offset":0,"path":"firmware/techsource-cyd.factory.bin"}]}],"name":"TechSource CYD Dashboard (CYD ESP32)","new_install_prompt_erase":true,"version":"1.0"}

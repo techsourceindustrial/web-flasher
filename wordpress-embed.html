@@ -1,0 +1,88 @@
+<!-- TechSource ESP32 flasher — WordPress embed fragment.
+     Paste into a Custom HTML block. Expects manifests and firmware under /esp32/. -->
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+  .ts-flasher{--bg:#0b0f14;--card:#121a23;--card2:#16212d;--line:#22303f;--text:#e8eef4;--muted:#9db2c4;--accent:#2dd4bf;--accent2:#38bdf8;--warn:#fbbf24;background:radial-gradient(1100px 500px at 50% -120px,#173042 0%,var(--bg) 60%);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-radius:18px;padding:34px 26px}
+  .ts-flasher *{box-sizing:border-box}
+  .ts-flasher .brand{display:flex;align-items:center;gap:14px}
+  .ts-flasher .logo{width:46px;height:46px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-weight:800;color:#06202a;font-size:20px}
+  .ts-flasher .brand b{font-size:22px;letter-spacing:.4px}
+  .ts-flasher .brand span{display:block;color:var(--muted);font-size:13px}
+  .ts-flasher h2.title{font-size:32px;line-height:1.15;margin:26px 0 10px;color:var(--text)}
+  .ts-flasher .lead{color:var(--muted);max-width:720px;margin:0}
+  .ts-flasher .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:24px}
+  .ts-flasher .card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+  .ts-flasher .tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--accent);border:1px solid #1f4d46;border-radius:999px;padding:3px 10px}
+  .ts-flasher .card h3{margin:2px 0 0;font-size:20px;color:var(--text)}
+  .ts-flasher .card p{margin:0;color:var(--muted)}
+  .ts-flasher .board{font-size:14px;color:var(--text)}
+  .ts-flasher .board b{color:var(--accent2)}
+  .ts-flasher .actions{margin-top:auto;padding-top:8px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .ts-flasher .src{color:var(--accent2);text-decoration:none;font-size:14px}
+  .ts-flasher .src:hover{text-decoration:underline}
+  .ts-flasher esp-web-install-button button{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06202a;border:0;border-radius:10px;padding:11px 22px;font-weight:700;font-size:15px;cursor:pointer}
+  .ts-flasher .note{border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:18px;background:rgba(18,26,35,.7)}
+  .ts-flasher .note h3{margin:0 0 8px;font-size:18px;color:var(--text)}
+  .ts-flasher .note p,.ts-flasher .note li{color:var(--muted)}
+  .ts-flasher .note ul{margin:6px 0 0;padding-left:20px}
+  .ts-flasher .warn{border-color:#5a4510;background:rgba(251,191,36,.06)}
+  .ts-flasher .warn h3{color:var(--warn)}
+  .ts-flasher .pl{color:var(--muted);font-size:15px}
+  .ts-flasher .foot{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  .ts-flasher .foot a{color:var(--accent2);text-decoration:none}
+</style>
+<div class="ts-flasher">
+  <div class="brand"><div class="logo">TS</div><div><b>TechSource</b><span>ESP32 &middot; radio &middot; automation</span></div></div>
+  <h2 class="title">ESP32 Firmware Flasher</h2>
+  <p class="lead">Install TechSource firmware straight from your browser — no tools, no drivers hunt. Connect the board over USB, pick the project, choose the serial port and flash.</p>
+  <div class="grid">
+    <section class="card">
+      <span class="tag">Drone Remote ID</span>
+      <h3>Remote ID Receiver — Node</h3>
+      <p>Receive-only drone Remote ID (OpenDroneID / DJI DroneID) listener over Wi-Fi and Bluetooth LE, forwarding detections to the gateway over ESP-NOW.</p>
+      <p class="board">Board: <b>ESP32-S3</b> (16 MB flash, external antenna recommended)</p>
+      <div class="actions">
+        <esp-web-install-button manifest="https://techsourceindustrial.github.io/web-flasher/manifest-rid-node.json"><button slot="activate">Install</button></esp-web-install-button>
+        <a class="src" href="https://github.com/techsourceindustrial/remote-id-receiver">Source on GitHub</a>
+      </div>
+    </section>
+    <section class="card">
+      <span class="tag">Drone Remote ID</span>
+      <h3>Remote ID Receiver — Gateway</h3>
+      <p>Gateway for the Remote ID node: receives ESP-NOW packets, shows status on the CYD screen and streams detections to the PC map server over USB.</p>
+      <p class="board">Board: <b>CYD ESP32</b> (ESP32-2432S028, ILI9341 display)</p>
+      <div class="actions">
+        <esp-web-install-button manifest="https://techsourceindustrial.github.io/web-flasher/manifest-rid-gateway.json"><button slot="activate">Install</button></esp-web-install-button>
+        <a class="src" href="https://github.com/techsourceindustrial/remote-id-receiver">Source on GitHub</a>
+      </div>
+    </section>
+    <section class="card">
+      <span class="tag">Home dashboard</span>
+      <h3>TechSource CYD Dashboard</h3>
+      <p>Original CYD home panel by TechSource: PC status and power-on, NTP clock, weather, nRF24 channel scanner and LTE scan results over USB.</p>
+      <p class="board">Board: <b>CYD ESP32</b> (ESP32-2432S028, ILI9341 display)</p>
+      <div class="actions">
+        <esp-web-install-button manifest="https://techsourceindustrial.github.io/web-flasher/manifest-techsource-cyd.json"><button slot="activate">Install</button></esp-web-install-button>
+        <a class="src" href="https://github.com/techsourceindustrial/techsource-cyd">Source on GitHub</a>
+      </div>
+    </section>
+  </div>
+  <section class="note">
+    <h3>Requirements</h3>
+    <ul>
+      <li>Desktop <b>Chrome</b> or <b>Edge</b> — flashing uses Web Serial and does not work on phones, Safari or Firefox.</li>
+      <li>A USB data cable (charge-only cables will not show a port).</li>
+      <li>Close other programs using the serial port (Arduino IDE, PlatformIO monitor, other browser tabs).</li>
+      <li>If the port does not appear, hold the board's BOOT button while connecting USB, then release it after selecting the port.</li>
+    </ul>
+  </section>
+  <section class="note warn">
+    <h3>Back up your board first</h3>
+    <p>Installing firmware overwrites the board's flash. If the board runs something you may want back, dump a full flash backup first (for example with esptool <code>read-flash</code>) before you press Install.</p>
+  </section>
+  <section class="note pl" lang="pl">
+    <h3>Po polsku</h3>
+    <p>Wgrywanie firmware prosto z przeglądarki: podłącz płytkę ESP32 kablem USB, wybierz projekt, kliknij Install i wskaż port szeregowy. Działa tylko w Chrome/Edge na komputerze (Web Serial), nie na telefonie. Przed nadpisaniem płytki zrób kopię jej flasha, jeśli chcesz móc wrócić do poprzedniego firmware.</p>
+  </section>
+  <div class="foot">TechSource &middot; <a href="https://github.com/techsourceindustrial">github.com/techsourceindustrial</a></div>
+</div>
