@@ -1,1 +1,16 @@
-{"builds":[{"chipFamily":"ESP32-S3","parts":[{"offset":0,"path":"firmware/node-esp32s3.factory.bin"}]}],"name":"Remote ID Receiver — Node (ESP32-S3)","new_install_prompt_erase":true,"version":"1.0"}
+{
+  "name": "Remote ID Receiver \u2014 Node ESP32-S3",
+  "version": "1.3",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "firmware/node-esp32s3.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

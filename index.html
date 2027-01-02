@@ -52,7 +52,7 @@
   <div class="grid">
     <section class="card">
       <span class="tag">Drone Remote ID</span>
-      <h2>Remote ID Receiver — Node</h2>
+      <h2>Remote ID Receiver — Node ESP32-S3 v1.3</h2>
       <p>Receive-only drone Remote ID (OpenDroneID / DJI DroneID) listener over Wi-Fi and Bluetooth LE, forwarding detections to the gateway over ESP-NOW.</p>
       <p class="board">Board: <b>ESP32-S3</b> (16 MB flash, external antenna recommended)</p>
       <div class="actions">
@@ -61,8 +61,18 @@
       </div>
     </section>
     <section class="card">
+      <span class="tag">Home listening station</span>
+      <h2>Gateway ESP32 v2.12</h2>
+      <p>Station gateway: ESP-NOW receiver for the node, web map/live view, hotspot auto-connect, CC1101 433/868 MHz listening (weather sensors, remotes, TPMS, wMBus), nRF905, AHT20+BMP280 indoor sensor, OTA updates. Wiring in the source repository docs.</p>
+      <p class="board">Board: <b>ESP32</b> (4 MB flash) + CC1101 / nRF905 / AHT20+BMP280 modules</p>
+      <div class="actions">
+        <esp-web-install-button manifest="manifest-gateway-esp32.json"><button slot="activate">Install</button></esp-web-install-button>
+        <a class="src" href="https://github.com/techsourceindustrial/remote-id-receiver">Source on GitHub</a>
+      </div>
+    </section>
+    <section class="card">
       <span class="tag">Drone Remote ID</span>
-      <h2>Remote ID Receiver — Gateway</h2>
+      <h2>Remote ID Receiver — Gateway CYD (legacy)</h2>
       <p>Gateway for the Remote ID node: receives ESP-NOW packets, shows status on the CYD screen and streams detections to the PC map server over USB.</p>
       <p class="board">Board: <b>CYD ESP32</b> (ESP32-2432S028, ILI9341 display)</p>
       <div class="actions">

@@ -12,8 +12,9 @@ and mirrored on GitHub Pages from this repository.
 
 | Project | Board | Manifest | Source |
 |---|---|---|---|
-| Remote ID Receiver — Node | ESP32-S3 | `manifest-rid-node.json` | [remote-id-receiver](https://github.com/techsourceindustrial/remote-id-receiver) |
-| Remote ID Receiver — Gateway | CYD ESP32 (ESP32-2432S028) | `manifest-rid-gateway.json` | [remote-id-receiver](https://github.com/techsourceindustrial/remote-id-receiver) |
+| Remote ID Receiver — Node ESP32-S3 v1.3 | ESP32-S3 | `manifest-rid-node.json` | [remote-id-receiver](https://github.com/techsourceindustrial/remote-id-receiver) |
+| Home Listening Station — Gateway ESP32 v2.12 | ESP32 (4 MB) + CC1101/nRF905/AHT20+BMP280 | `manifest-gateway-esp32.json` | [remote-id-receiver](https://github.com/techsourceindustrial/remote-id-receiver) |
+| Remote ID Receiver — Gateway CYD (legacy) | CYD ESP32 (ESP32-2432S028) | `manifest-rid-gateway.json` | [remote-id-receiver](https://github.com/techsourceindustrial/remote-id-receiver) |
 | TechSource CYD Dashboard | CYD ESP32 (ESP32-2432S028) | `manifest-techsource-cyd.json` | [techsource-cyd](https://github.com/techsourceindustrial/techsource-cyd) |
 
 Factory images live in `firmware/` and are flashed at offset `0x0`

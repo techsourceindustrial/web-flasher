@@ -1,0 +1,16 @@
+{
+  "name": "Home Listening Station \u2014 Gateway ESP32",
+  "version": "2.12",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "firmware/gateway-esp32.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

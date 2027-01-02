@@ -1,1 +1,16 @@
-{"builds":[{"chipFamily":"ESP32","parts":[{"offset":0,"path":"firmware/gateway-cyd.factory.bin"}]}],"name":"Remote ID Receiver — Gateway (CYD ESP32)","new_install_prompt_erase":true,"version":"1.0"}
+{
+  "name": "Remote ID Receiver \u2014 Gateway CYD (legacy)",
+  "version": "1.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "firmware/gateway-cyd.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
